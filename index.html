@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio de Huseyin OZKAN</title>
+<style>
+:root{--violet:#5b21b6;--violet2:#7c3aed;--bg:#f8fafc;--text:#111827;--muted:#4b5563;--card:#fff;--border:#e5e7eb;--shadow:0 16px 40px rgba(17,24,39,.08)}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}.layout{display:grid;grid-template-columns:320px 1fr;min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-right:1px solid var(--border);padding:28px;display:flex;flex-direction:column;gap:28px}.brand{font-size:24px;font-weight:900;color:var(--violet)}.nav{display:grid;gap:10px}.nav a{padding:14px 16px;border-radius:10px;color:#374151;font-weight:650}.nav a:hover,.nav a.active{background:#ede9fe;color:var(--violet)}.side-img{border-radius:12px;overflow:hidden;height:210px;box-shadow:var(--shadow);position:relative}.side-img img{width:100%;height:100%;object-fit:cover;filter:saturate(.9)}.side-img:after{content:'IUT Colmar\A Réseaux & Télécommunications';white-space:pre;position:absolute;inset:auto 0 0;padding:18px;color:white;font-weight:800;text-align:center;background:linear-gradient(transparent,rgba(91,33,182,.85))}.contact-mini{display:grid;gap:13px;color:#374151;font-size:14px}.footer{margin-top:auto;color:#6b7280;font-size:13px;text-align:center}.main{overflow:hidden}.hero{min-height:520px;background:linear-gradient(120deg,#fff,#faf5ff);position:relative;padding:90px 8vw 70px;border-bottom:1px solid var(--border)}.hero:before{content:'';position:absolute;right:12%;top:72px;width:310px;height:310px;border-radius:50%;border:88px solid var(--violet);opacity:.92}.hero:after{content:'';position:absolute;right:-130px;bottom:-190px;width:520px;height:520px;border-radius:50%;background:#ede9fe}.hero-content{position:relative;z-index:1;max-width:760px}.hero h1{font-size:clamp(44px,6vw,72px);line-height:1.05;margin:0 0 18px;font-weight:950;letter-spacing:-.05em}.hero h1 span{color:var(--violet)}.subtitle{font-size:24px;color:var(--violet);font-weight:850;margin-bottom:22px}.hero p{font-size:18px;color:#374151;max-width:720px}.buttons{display:flex;gap:18px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:8px;border:1px solid #c4b5fd;font-weight:850;color:var(--violet);background:white}.btn.primary{background:linear-gradient(135deg,var(--violet),var(--violet2));color:white;border:0;box-shadow:0 12px 25px rgba(91,33,182,.25)}section{padding:48px 7vw}.section-title{text-align:center;font-size:34px;margin:0 0 30px;font-weight:950}.section-title:after{content:'';display:block;width:60px;height:4px;background:var(--violet);margin:12px auto 0;border-radius:999px}.about-card{max-width:980px;margin:auto;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:30px;box-shadow:var(--shadow);display:grid;grid-template-columns:80px 1fr;gap:24px;align-items:center}.icon{width:64px;height:64px;border-radius:50%;background:#ede9fe;color:var(--violet);display:grid;place-items:center;font-size:32px}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px;box-shadow:var(--shadow)}.card h3{margin:.2rem 0 .4rem}.card p{color:var(--muted);font-size:15px}.bar{height:10px;background:#eef2f7;border-radius:20px;overflow:hidden;margin-top:22px}.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--violet),var(--violet2));border-radius:20px}.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.tag{display:inline-block;background:#ede9fe;color:var(--violet);font-weight:800;font-size:12px;padding:5px 9px;border-radius:999px}.project-link{color:var(--violet);font-weight:850}.contact-box{max-width:760px;margin:auto;background:linear-gradient(135deg,#fff,#f5f3ff);border:1px solid var(--border);border-radius:16px;padding:30px;box-shadow:var(--shadow);text-align:center}.mobile-title{display:none}
+@media(max-width:980px){.layout{display:block}.sidebar{position:relative;height:auto}.mobile-title{display:block}.cards,.projects{grid-template-columns:1fr 1fr}.hero{padding:70px 6vw}.hero:before{opacity:.16;right:-70px}.about-card{grid-template-columns:1fr}.side-img{height:160px}}@media(max-width:640px){.cards,.projects{grid-template-columns:1fr}.hero h1{font-size:42px}.subtitle{font-size:19px}.sidebar{padding:20px}.nav{grid-template-columns:1fr 1fr}.hero:before{width:240px;height:240px;border-width:64px}}
+
+.ludo-card{grid-column:1/-1;border:2px solid #ddd6fe;background:linear-gradient(135deg,#ffffff,#faf5ff)}
+.ludo-card h3{font-size:24px;margin-bottom:8px}
+.ludo-card .english-box{margin-top:18px;padding:20px;border-radius:14px;background:#ffffff;border:1px solid #e9d5ff}
+.ludo-card .english-box h4{margin:0 0 10px;color:var(--violet);font-size:18px}
+.tech-list{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tech-list span{background:#ede9fe;color:#4c1d95;border-radius:999px;padding:7px 11px;font-weight:700;font-size:13px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn-secondary{display:inline-block;background:#111827;color:white;padding:12px 16px;border-radius:10px;font-weight:800}
+.btn-secondary:hover{background:#374151}
+
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <div class="brand">Huseyin OZKAN</div>
+  <nav class="nav">
+    <a class="active" href="#accueil">⌂ Accueil</a><a href="#apropos">♡ À propos</a><a href="#competences">⌘ Compétences</a><a href="#projets">▣ Projets</a><a href="#contact">✉ Contact</a>
+  </nav>
+  <div class="side-img"><img src="images/iut-colmar.jpg" alt="IUT Colmar"></div>
+  <div class="contact-mini">
+    <a href="https://www.linkedin.com/in/huseyin-ozkan-33811433b/">LinkedIn ↗</a>
+    <a href="mailto:ozkan.huseyin.pro@gmail.com">ozkan.huseyin.pro@gmail.com ↗</a>
+    <span>📍 Colmar, France</span>
+    <a href="cv.pdf">📄 Voir mon CV</a>
+  </div>
+  <div class="footer">© 2024 Huseyin OZKAN<br>Tous droits réservés.</div>
+</aside>
+<main class="main">
+<header id="accueil" class="hero">
+ <div class="hero-content">
+  <h1>Huseyin <span>OZKAN</span></h1>
+  <div class="subtitle">Étudiant en BUT Réseaux & Télécommunications</div>
+  <p>Passionné par les réseaux, les télécommunications et les nouvelles technologies. Actuellement en formation à l'IUT de Colmar, je souhaite devenir administrateur réseaux.</p>
+  <div class="buttons"><a class="btn primary" href="#projets">▣ Voir mes projets</a><a class="btn" href="#contact">✉ Me contacter</a></div>
+ </div>
+</header>
+<section id="apropos"><h2 class="section-title">À propos de moi</h2><div class="about-card"><div class="icon">♙</div><p>Je m'appelle Huseyin OZKAN, étudiant en BUT Réseaux et Télécommunications à l'IUT de Colmar. Je m'intéresse particulièrement à l'administration réseau, à la cybersécurité et à l'optimisation des infrastructures. Curieux et motivé, j'aime relever des défis techniques et travailler en équipe sur des projets concrets.</p></div></section>
+<section id="competences"><h2 class="section-title">Compétences</h2><div class="cards">
+ <div class="card"><div class="icon">⌘</div><h3>Réseaux</h3><p>Configuration, routage, commutation, VLAN, TCP/IP, VPN.</p><div class="bar"><span style="width:90%"></span></div></div>
+ <div class="card"><div class="icon">▤</div><h3>Systèmes</h3><p>Windows Server, Linux Debian, VMware, VirtualBox.</p><div class="bar"><span style="width:80%"></span></div></div>
+ <div class="card"><div class="icon">◈</div><h3>Sécurité</h3><p>Pare-feu, ACL, VPN, bases de cybersécurité.</p><div class="bar"><span style="width:75%"></span></div></div>
+ <div class="card"><div class="icon">&lt;/&gt;</div><h3>Développement</h3><p>Python, C, HTML/CSS, JavaScript, Django.</p><div class="bar"><span style="width:70%"></span></div></div>
+</div></section>
+<section id="projets"><h2 class="section-title">Projets</h2><div class="projects">
+ <article class="card ludo-card">
+   <span class="tag">SAE 2.03</span>
+   <h3>Application web de gestion d'une ludothèque</h3>
+   <p>Projet collaboratif réalisé avec Django et MariaDB. L'objectif était de créer une application web permettant de gérer des jeux, auteurs, catégories, joueurs, commentaires et listes personnelles.</p>
+   <p><strong>Mon rôle :</strong> infrastructure, configuration des serveurs Linux, installation de MariaDB, déploiement du serveur web, vérification des services et participation au suivi GitHub.</p>
+   <div class="tech-list">
+     <span>Django</span><span>Python</span><span>MariaDB</span><span>HTML/CSS</span><span>Debian</span><span>Apache</span><span>GitHub</span>
+   </div>
+   <div class="english-box">
+     <h4>English Summary</h4>
+     <p>This project involved the design and deployment of a web application for managing a board game library. The application was developed using Django and MariaDB and allows users to manage games, authors, categories, players, comments and personal game collections.</p>
+     <p>Users can rate and comment on games, view statistics based on ratings, and import new games from CSV files. The application also provides player profiles displaying their game lists and comments.</p>
+     <p>My main contribution focused on infrastructure and deployment. I configured the Linux virtual machines, installed and configured MariaDB and the web server, ensured communication between services, managed deployment, and participated in project planning and GitHub management.</p>
+     <p>This project helped me improve my skills in Linux administration, database management, web application deployment and teamwork.</p>
+   </div>
+   <div class="btn-row">
+     <a class="project-link" href="https://github.com/gglouay100-hashq/SAE2.03" target="_blank" rel="noopener">Voir le GitHub →</a>
+   </div>
+ </article>
+ <article class="card"><span class="tag">SAE</span><h3>EVE-NG & Simulation réseau</h3><p>Installation d'une VM EVE-NG, création de LABs, configuration Cisco et analyse Wireshark.</p><a class="project-link" href="SAE1.02-TP1-GuideEVE-NG2025.pdf">Voir la preuve →</a></article>
+ <article class="card"><span class="tag">WiFi</span><h3>Dispositif de transmission</h3><p>Câblage de points d'accès, mesures WiFi et cartographie de couverture avec Acrylic.</p><a class="project-link" href="SAE_1.03.pdf">Voir le document →</a></article>
+ <article class="card"><span class="tag">Web</span><h3>Django & MariaDB</h3><p>Déploiement d'une application web CRUD sur Debian avec Python, Django et MariaDB.</p><a class="project-link" href="https://github.com/Grenat-404/SAE.trafic_aerien">GitHub →</a></article>
+</div></section>
+<section id="contact"><h2 class="section-title">Contact</h2><div class="contact-box"><p>Ouvert aux opportunités, collaborations ou échanges autour des réseaux et télécommunications.</p><p><b>Email :</b> <a class="project-link" href="mailto:ozkan.huseyin.pro@gmail.com">ozkan.huseyin.pro@gmail.com</a></p><p><b>LinkedIn :</b> <a class="project-link" href="https://www.linkedin.com/in/huseyin-ozkan-33811433b/">Mon profil LinkedIn</a></p><p><b>GitHub :</b> <a class="project-link" href="https://github.com/huso1903">Mes projets GitHub</a></p></div></section>
+</main>
+</div>
+</body>
+</html>
